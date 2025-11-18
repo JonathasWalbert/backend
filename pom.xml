@@ -8,11 +8,11 @@
 		<version>3.5.3</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.roseburguer</groupId>
-	<artifactId>Rose-burguer</artifactId>
+	<groupId>com.alanacloset</groupId>
+	<artifactId>Alana-closet</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Rose-burguer</name>
-	<description>API para lanchonete</description>
+	<name>Alana-closet</name>
+	<description>API para loja de roupas</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -81,6 +81,22 @@
 			<scope>test</scope>
 		</dependency>
 
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-security</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>org.springframework.security</groupId>
+			<artifactId>spring-security-test</artifactId>
+			<scope>test</scope>
+		</dependency>
+
+		<dependency>
+			<groupId>com.auth0</groupId>
+			<artifactId>java-jwt</artifactId>
+			<version>4.5.0</version>
+		</dependency>
 
         <dependency>
             <groupId>org.springdoc</groupId>
